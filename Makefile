@@ -3,7 +3,7 @@
 
 SHELL=/bin/bash
 MKDOCS_IMAGE_ID := $(shell docker images -q laminas/mkdocs | xargs)
-DOCKER_PHP=-it -w /app -v ${PWD}:/app --rm php:8.2-alpine
+DOCKER_PHP=-it -w /app -v ${PWD}:/app --rm php:8.3-alpine
 MDLINT_FILE = https://raw.githubusercontent.com/laminas/laminas-continuous-integration-action/e321dbdcc74e665512b5d2e8fd9012b3432df897/setup/markdownlint/markdownlint.json
 
 MK_BLUE = echo -e "\033[34m"$(1)"\033[0m"
